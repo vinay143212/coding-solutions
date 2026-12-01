@@ -16,7 +16,7 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **5** |
+| 🟢 Easy | **5** |. 
 | 🟡 Medium | **86** |
 | 🔴 Hard | **2** |
 | **Total** | **93** |
