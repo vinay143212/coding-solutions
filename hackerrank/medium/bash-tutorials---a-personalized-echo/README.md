@@ -30,7 +30,7 @@ The evaluation will be case-sensitive.
     
 **Sample Input 1**  
 
-    Prashant
+    Prashant.  
 
 **Sample Output 1**  
 
