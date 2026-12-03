@@ -12,7 +12,7 @@ No other character will be provided as input.
 
 
     
-
+  
 **Input Format**
 
 One character 
