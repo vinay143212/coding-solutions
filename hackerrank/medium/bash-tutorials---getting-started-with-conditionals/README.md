@@ -30,7 +30,7 @@ echo `YES` or `NO` to STDOUT.
 
 **Language:** Bash  
 **Runtime:** N/A  
-**Memory:** N/A  
+**Memory:** N/A     
 **Submitted:** 2026-09-11T14:12:11.773Z  
 
 ```sh
