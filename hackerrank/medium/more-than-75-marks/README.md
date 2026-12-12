@@ -21,7 +21,7 @@ The *Name* column only contains uppercase (`A`-`Z`) and lowercase (`a`-`z`) lett
 ## Solution
 
 **Language:** SQL  
-**Runtime:** N/A  
+**Runtime:** N/A    
 **Memory:** N/A  
 **Submitted:** 2026-11-09T02:46:00.860Z  
 
