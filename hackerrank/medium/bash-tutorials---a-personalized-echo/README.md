@@ -11,7 +11,7 @@ Write a Bash script which accepts $name$ as input and displays the greeting
    
 There is one line of text, $name$.  
 
-**Constraints**
+**Constraints**   
   
    
 
