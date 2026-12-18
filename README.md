@@ -1,25 +1,27 @@
 <div align="center">
 
-# 🧠 Coding Solutions
+<img src="https://images.weserv.nl/?url=github.com/PushMyCode-HQ.png&w=140&h=140&mask=corners&mrad=28" width="70" height="70" alt="PushMyCode Logo" />
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-93-blue?style=for-the-badge)
+# Coding Solutions
+
+![Total Solved](https://img.shields.io/badge/Total_Solved-95-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
-![Last Synced](https://img.shields.io/badge/Last_Synced-30--11--2026-green?style=for-the-badge)
+![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--18-green?style=for-the-badge)
 
 > 🚀 Auto-synced by [**PushMyCode**](https://github.com/PushMyCode-HQ) — solve it, forget it, it's on GitHub.
 
 </div>
 
 ---
-  
+
 ## 📊 Stats
 
-| Difficulty | Solved |. 
+| Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **5** |.   
-| 🟡 Medium | **86** |
+| 🟢 Easy | **5** |
+| 🟡 Medium | **88** |
 | 🔴 Hard | **2** |
-| **Total** | **93** |
+| **Total** | **95** |
 
 ## 🛠️ Languages
 
@@ -27,7 +29,7 @@
 |:---:|:---:|
 | Python | **43** |
 | Bash | **26** |
-| SQL | **22** |
+| SQL | **24** |
 | db2 | **2** |
 
 ## 📂 Repository Structure
@@ -40,6 +42,8 @@
 │   └── hard/
 ├── hackerrank/
 ├── codechef/
+├── codeforces/
+├── codingninjas/
 └── gfg/
 ```
 
@@ -47,6 +51,6 @@
 
 <div align="center">
 
-*Last updated: 2026-11-30* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
+*Last updated: 2026-12-18* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
