@@ -17,7 +17,7 @@ The **CITY** table is described as follows:
 
 **Language:** SQL  
 **Runtime:** N/A  
-**Memory:** N/A  
+**Memory:** N/A    
 **Submitted:** 2026-12-20T15:06:38.101Z     
 
 ```sql
