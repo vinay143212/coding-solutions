@@ -31,7 +31,7 @@
 | Bash | **26** |
 | SQL | **26** |
 | db2 | **2** |
-
+  
 ## 📂 Repository Structure
 
 ```
