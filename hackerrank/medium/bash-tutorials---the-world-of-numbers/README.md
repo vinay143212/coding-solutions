@@ -15,7 +15,7 @@ Given two integers, $X$ and $Y$, find their sum, difference, product, and quotie
 
 $-100 \le X,Y \le 100$  
 $Y \ne 0$
-
+  
 
 **Output Format**
 
