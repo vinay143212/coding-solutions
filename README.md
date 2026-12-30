@@ -41,7 +41,7 @@
 │   ├── medium/
 │   └── hard/
 ├── hackerrank/
-├── codechef/
+├── codechef/. 
 ├── codeforces/
 ├── codingninjas/
 └── gfg/
