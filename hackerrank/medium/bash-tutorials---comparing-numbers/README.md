@@ -23,7 +23,7 @@ Two lines containing one integer each ($X$ and $Y$, respectively).
 
 **Output Format**
 
-Exactly one of the following lines:   
+Exactly one of the following lines:   vv
 - _X is less than Y_   
 - _X is greater than Y_   
 - _X is equal to Y_
