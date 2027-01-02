@@ -32,7 +32,7 @@ Print the runner-up score.
 **Runtime:** N/A  
 **Memory:** N/A  
 **Submitted:** 2026-08-19T03:50:38.554Z  
-
+   
 ```py
 if __name__ == '__main__':
     n = int(input())
